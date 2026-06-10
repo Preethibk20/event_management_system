@@ -4,7 +4,7 @@ A modern, full-stack event management application built with **Spring Boot 4.0**
 
 This application demonstrates a comprehensive dashboard featuring category filtering with two distinct modes: **Client-side filtering** (instant, in-memory) and **Server-side filtering** (fetching dynamically from database REST API endpoints).
 
----
+Demo video:https://www.loom.com/share/5cf2c4f98785433288f6499b910fd11e
 
 ## Technical Stack
 
